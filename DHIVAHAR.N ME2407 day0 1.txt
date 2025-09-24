@@ -1,0 +1,42 @@
+#include <stdio.h>
+int a,b,c,d,total,avg;
+int main() {
+    printf("Enter the number a:");
+    scanf("%d",&a);
+    printf("Enter the number b:");
+    scanf("%d",&b);
+    printf("Enter the number c:");
+    scanf("%d",&c);
+    printf("Enter the number d:");
+    scanf("%d",&d);
+    if(a>b){
+        printf("a lesser b");
+    }
+        else{
+            printf("a greatr b");
+        }
+    return 0;
+}
+
+out put:
+
+
+Enter the number a:99
+Enter the number b:98
+Enter the number c:97
+Enter the number d:97
+a lesser b
+
+=== Code Execution Successful ===
+
+
+Out put:
+
+
+Enter the number a:1
+Enter the number b:3
+Enter the number c:2
+Enter the number d:5
+a greatr b
+
+=== Code Execution Successful ===
